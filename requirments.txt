@@ -1,0 +1,39 @@
+# ─── Core Framework ──────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# ─── LangChain Ecosystem ──────────────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-tavily
+langchain-classic
+sentence-transformers
+
+# ─── LangGraph (Agent Memory & State) ────────────────────────────────────────
+langgraph
+
+# ─── LLM Provider ────────────────────────────────────────────────────────────
+google-generativeai
+
+# ─── MCP Server ──────────────────────────────────────────────────────────────
+fastmcp
+
+# ─── RAG & Embeddings ────────────────────────────────────────────────────────
+langchain-huggingface
+faiss-cpu
+
+# ─── Document Loading ─────────────────────────────────────────────────────────
+pymupdf
+unstructured
+
+requests
+feedparser           # Google News RSS parsing
+wikipedia            # Wikipedia search backend
+
+# ─── LangSmith Observability ──────────────────────────────────────────────────
+langsmith
+
